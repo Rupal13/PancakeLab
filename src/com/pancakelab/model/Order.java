@@ -11,7 +11,7 @@ import java.util.UUID;
  * This class represents a customer's order containing delivery details, a list
  * of requested pancake recipes, and the current lifecycle status. It enforces
  * domain rules for adding pancakes and transitions between states.
- *
+ * <p>
  * Do not Ask Principle applied here.
  */
 public class Order {
